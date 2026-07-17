@@ -1,0 +1,2 @@
+﻿time,sp,flow_pv,flow_ma,level,level_ma,out,mode,connected,message
+2026-07-05T00:25:07.466,5.0000,0.0000,4.0000,0.0000,4.0000,30.0000,manual,0,通信/控制错误：TCP connection failed: timed out

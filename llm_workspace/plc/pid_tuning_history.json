@@ -1,0 +1,1706 @@
+[
+  {
+    "time": "2026-07-05 09:55:01",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_095057_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.6,
+      "kd": 0.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.35,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.35\nKd: 0.2",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 09:57:16",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_095653_auto_off.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.35,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 25.0,
+      "ki": 1.2,
+      "kd": 0.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 25.0\nKi: 1.2\nKd: 0.5\nT:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 09:57:51",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_095653_auto_off.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.35,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.35,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "Increase $K_p$ to say 20-30 to make the rise steeper.\n2> Increase $K_i$",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 10:07:46",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_100635_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.6,
+      "kd": 0.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.4,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.4\nKd: 0.2\nT:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:29:16",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_112855_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.6,
+      "kd": 0.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 6.0,
+      "ki": 0.5,
+      "kd": 0.2,
+      "sample_time_s": 0.0,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 6.0\nKi: 0.5\nKd: 0.2\nT: 0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:31:23",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_113059_100s.png",
+    "old_params": {
+      "kp": 6.0,
+      "ki": 0.5,
+      "kd": 0.2,
+      "sample_time_s": 0.0,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 1.2,
+      "ki": 0.15,
+      "kd": 0.05,
+      "sample_time_s": 0.0,
+      "integral_separation_threshold": 2.0,
+      "output_min": 0.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 1.2\nKi: 0.15\nKd: 0.05\nT",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:44:47",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_114425_100s.png",
+    "old_params": {
+      "kp": 6.0,
+      "ki": 0.5,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 4.5,
+      "ki": 0.3,
+      "kd": 0.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 4.5\nKi: 0.3\nKd: 0.4\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:46:53",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_114631_100s.png",
+    "old_params": {
+      "kp": 4.5,
+      "ki": 0.3,
+      "kd": 0.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 6.5,
+      "ki": 0.5,
+      "kd": 0.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 6.5\nKi: 0.5\nKd: 0.4\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:53:17",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_115255_100s.png",
+    "old_params": {
+      "kp": 6.5,
+      "ki": 0.5,
+      "kd": 0.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 4.8,
+      "ki": 0.12,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 4.8\nKi: 0.12\nKd: 1.0\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 11:58:40",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_115820_100s.png",
+    "old_params": {
+      "kp": 4.8,
+      "ki": 0.12,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.45,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.45\nKd: 0.8\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 12:01:20",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_120100_100s.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.45,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.35,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.5\nKi: 0.35\nKd: 1.0\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 12:10:29",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_121010_100s.png",
+    "old_params": {
+      "kp": 7.5,
+      "ki": 0.35,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 5.5,
+      "ki": 0.3,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 5.5\nKi: 0.3\nKd: 1.5\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-05 12:13:11",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260705_121251_100s.png",
+    "old_params": {
+      "kp": 5.5,
+      "ki": 0.3,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 6.5,
+      "ki": 0.15,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 6.5\nKi: 0.15\nKd: 2.0\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:12:21",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_191159_100s.png",
+    "old_params": {
+      "kp": 6.5,
+      "ki": 0.15,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 18.0,
+      "ki": 0.4,
+      "kd": 4.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 18.0\nKi: 0.4\nKd: 4.5\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:15:08",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_191443_100s.png",
+    "old_params": {
+      "kp": 18.0,
+      "ki": 0.4,
+      "kd": 4.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 10.0,
+      "ki": 0.25,
+      "kd": 3.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 10.0\nKi: 0.25\nKd: 3.0\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:18:00",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_191731_100s.png",
+    "old_params": {
+      "kp": 10.0,
+      "ki": 0.25,
+      "kd": 3.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.3,
+      "kd": 5.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.3\nKd: 5.0\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:20:54",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_192023_100s.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.3,
+      "kd": 5.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 14.0,
+      "ki": 0.2,
+      "kd": 6.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 14.0\nKi: 0.2\nKd: 6.0\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:24:05",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_192318_100s.png",
+    "old_params": {
+      "kp": 14.0,
+      "ki": 0.2,
+      "kd": 6.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 10.0,
+      "ki": 0.5,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 10.0\nKi: 0.5\nKd: 2.0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:27:20",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_192653_100s.png",
+    "old_params": {
+      "kp": 10.0,
+      "ki": 0.5,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.0,
+      "ki": 0.3,
+      "kd": 5.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.0\nKi: 0.3\nKd: 5.0\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:30:19",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_192944_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.3,
+      "kd": 5.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 10.0,
+      "ki": 0.4,
+      "kd": 6.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 10.0\nKi: 0.4\nKd: 6.0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:33:04",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_193241_100s.png",
+    "old_params": {
+      "kp": 10.0,
+      "ki": 0.4,
+      "kd": 6.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 5.0,
+      "ki": 0.3,
+      "kd": 4.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 2.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 5.0\nKi: 0.3\nKd: 4.0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:34:24",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_193241_100s.png",
+    "old_params": {
+      "kp": 9.0,
+      "ki": 0.6,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.4,
+      "kd": 3.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.5\nKi: 0.4\nKd: 3.5",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:44:10",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_194347_100s.png",
+    "old_params": {
+      "kp": 10.0,
+      "ki": 0.6,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.6,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.5\nKi: 0.6\nKd: 2.0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:46:56",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_194633_100s.png",
+    "old_params": {
+      "kp": 7.5,
+      "ki": 0.6,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 10.5,
+      "ki": 0.45,
+      "kd": 4.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 10.5\nKi: 0.45\nKd: 4",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:49:43",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_194919_100s.png",
+    "old_params": {
+      "kp": 10.5,
+      "ki": 0.45,
+      "kd": 4.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 16.0,
+      "ki": 0.65,
+      "kd": 4.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 16.0\nKi: 0.65\nKd: 4.",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:54:35",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_195410_100s.png",
+    "old_params": {
+      "kp": 10.0,
+      "ki": 0.65,
+      "kd": 4.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.5\nKi: 0.45\nKd: 5.5\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 19:57:22",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_195658_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "will help eliminate the steady-state error faster and more effectively. Increasing Kp slightly will improve responsiveness.\n\n    PID_TUNING_RESULT\n    Kp",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 20:50:45",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_205009_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.0,
+      "ki": 0.8,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 9.0\nKi: 0.8\nKd: 5.5\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 20:54:11",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_205308_100s.png",
+    "old_params": {
+      "kp": 9.0,
+      "ki": 0.8,
+      "kd": 5.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.0,
+      "ki": 0.4,
+      "kd": 6.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 9.0\nKi: 0.4\nKd: 6.0\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:03:12",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_220039_auto_off.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.6,
+      "kd": 0.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 1.2,
+      "kd": 0.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 1.2\nKd: 0.2\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:05:57",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_220521_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.6,
+      "kd": 0.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.0,
+      "ki": 0.3,
+      "kd": 0.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.0\nKi: 0.3\nKd: 0.5\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:08:40",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_220819_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.3,
+      "kd": 0.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.6,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.6\nKd: 0.8\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:11:28",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_221102_100s.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.6,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.0,
+      "ki": 0.4,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.0\nKi: 0.4\nKd: 1.0\nIntegralThreshold: 1.5\nReason: 当前系统存在明显的低频振荡且超调较大，100s内未能进入稳定带。按照要求减小 Kp 以降低增益，同时适当减小 Ki 并增大 Kd 以增强系统阻尼，从而抑制振荡并加快调节过程。",
+    "reason": "当前系统存在明显的低频振荡且超调较大，100s内未能进入稳定带。按照要求减小 Kp 以降低增益，同时适当减小 Ki 并增大 Kd 以增强系统阻尼，从而抑制振荡并加快调节过程。"
+  },
+  {
+    "time": "2026-07-06 22:14:15",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_221352_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.4,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.8,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.8\nKd: 1.5\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:30:38",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_223013_100s.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.8,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 1.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.5\nKi: 0.45\nKd: 1.1\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:33:23",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_223302_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.45,
+      "kd": 1.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.0,
+      "ki": 0.55,
+      "kd": 1.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.0\nKi: 0.55\nKd: 1.2\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:36:15",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_223546_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.55,
+      "kd": 1.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.8,
+      "ki": 0.38,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.8\nKi: 0.38\nKd: 1.0\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-06 22:39:00",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260706_223837_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.38,
+      "kd": 1.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.2,
+      "ki": 0.45,
+      "kd": 1.05,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.2\nKi: 0.45\nKd: 1.05\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 18:30:32",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_182345_100s.png",
+    "old_params": {
+      "kp": 8.2,
+      "ki": 0.45,
+      "kd": 1.05,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.5,
+      "kd": 1.1,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.5\nKi: 0.5\nKd: 1.1\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 19:07:39",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_190545_100s.png",
+    "old_params": {
+      "kp": 8.2,
+      "ki": 0.45,
+      "kd": 1.05,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.5,
+      "ki": 0.65,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 9.5\nKi: 0.65\nKd: 0.8\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 19:49:38",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_194916_100s.png",
+    "old_params": {
+      "kp": 9.5,
+      "ki": 0.65,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.5,
+      "ki": 0.45,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "8.5 but < 9.5)*\n    *   *Ki: 0.45 (Back to successful history levels)*",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 19:52:24",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_195201_100s.png",
+    "old_params": {
+      "kp": 9.5,
+      "ki": 0.45,
+      "kd": 0.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.8,
+      "ki": 0.52,
+      "kd": 1.15,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.8\nKi: 0.52\nKd: 1.15\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 19:55:11",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_195446_100s.png",
+    "old_params": {
+      "kp": 8.8,
+      "ki": 0.52,
+      "kd": 1.15,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.8,
+      "ki": 0.48,
+      "kd": 1.3,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.8\nKi: 0.48\nKd: 1.3\nIntegralThreshold: 1.5\nReason: 减小比例系数以降低超调量，增加微分系数以抑制响应曲线的振荡趋势，微调积分系数以保证在100s内稳定并减小稳态误差。",
+    "reason": "减小比例系数以降低超调量，增加微分系数以抑制响应曲线的振荡趋势，微调积分系数以保证在100s内稳定并减小稳态误差。"
+  },
+  {
+    "time": "2026-07-07 19:57:59",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_195712_auto_off.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.48,
+      "kd": 1.3,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.2,
+      "ki": 0.55,
+      "kd": 1.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.2\nKi: 0.55\nKd: 1.2\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 20:08:35",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_195948_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.48,
+      "kd": 1.3,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.2,
+      "ki": 0.42,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.2\nKi: 0.42\nKd: 1.5\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 20:16:12",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_201547_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.48,
+      "kd": 1.3,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 6.2,
+      "ki": 0.42,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 6.2\nKi: 0.42\nKd: 1.5",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 20:23:37",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_202239_100s.png",
+    "old_params": {
+      "kp": 6.2,
+      "ki": 0.42,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.6,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.5\nKi: 0.6\nKd: 1.5\nIntegralThreshold:",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 20:25:50",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_202528_100s.png",
+    "old_params": {
+      "kp": 7.5,
+      "ki": 0.6,
+      "kd": 1.5,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.0,
+      "ki": 0.35,
+      "kd": 1.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.0\nKi: 0.35\nKd: 1.4",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-07 20:28:36",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260707_202810_100s.png",
+    "old_params": {
+      "kp": 7.0,
+      "ki": 0.35,
+      "kd": 1.4,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.45,
+      "kd": 1.6,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.5\nKi: 0.45\nKd: 1.6\nIntegralThreshold",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 08:53:50",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_085322_100s.png",
+    "old_params": {
+      "kp": 7.5,
+      "ki": 0.45,
+      "kd": 1.6,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.5,
+      "ki": 0.45,
+      "kd": 1.6,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "L/min.\n    *   SP is 6.0, initial PV is ~4.3. Difference is 1",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 08:54:15",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_085322_100s.png",
+    "old_params": {
+      "kp": 7.5,
+      "ki": 0.45,
+      "kd": 1.6,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.5\nKi: 0.42\nKd: 1.8",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 09:40:01",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_093942_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.5,
+      "ki": 0.85,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.5\nKi: 0.85\nKd: 1.8\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 09:42:10",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_094152_100s.png",
+    "old_params": {
+      "kp": 12.5,
+      "ki": 0.85,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 15.0,
+      "ki": 0.85,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "toward SP faster.\n        3. Increase Ki to 1.2 to eliminate the large offset faster.\n\n    *   Kp: 15.",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 09:44:25",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_094407_100s.png",
+    "old_params": {
+      "kp": 15.0,
+      "ki": 0.85,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 12.0,
+      "ki": 0.75,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 12.0\nKi: 0.75\nKd: 2.0",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 09:47:07",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_094649_100s.png",
+    "old_params": {
+      "kp": 12.0,
+      "ki": 0.75,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 14.5,
+      "ki": 0.95,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 14.5\nKi: 0.95\nKd: 1.8\nIntegral",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-08 10:12:01",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_101201_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260708_101201_100s.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-10 18:05:41",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_180541_auto_off.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_180541_auto_off.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-10 18:09:06",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_180850_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.5,
+      "ki": 0.42,
+      "kd": 2.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 9.5\nKi: 0.42\nKd: 2.2\nIntegralThreshold: 1.5\nReason: 适当增大比例系数 Kp 至 9.5 以提升响应速度，同时增大微分系数 Kd 至 2.2 以提供更强的阻尼，从而抑制系统后半程的低频波动并减少超调。",
+    "reason": "适当增大比例系数 Kp 至 9.5 以提升响应速度，同时增大微分系数 Kd 至 2.2 以提供更强的阻尼，从而抑制系统后半程的低频波动并减少超调。"
+  },
+  {
+    "time": "2026-07-10 18:11:46",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_181128_100s.png",
+    "old_params": {
+      "kp": 9.5,
+      "ki": 0.42,
+      "kd": 2.2,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 9.5,
+      "ki": 0.46,
+      "kd": 1.9,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 9.5\nKi: 0.46\nKd: 1.9\nIntegralThreshold: 1.5\nReason: 适当减小微分系数 Kd 至 1.9 以减轻系统过度阻尼，加快响应速度；同时适当增大积分系数 Ki 至 0.46，以加快积分作用并消除残余的稳态误差。",
+    "reason": "适当减小微分系数 Kd 至 1.9 以减轻系统过度阻尼，加快响应速度；同时适当增大积分系数 Ki 至 0.46，以加快积分作用并消除残余的稳态误差。"
+  },
+  {
+    "time": "2026-07-10 18:13:43",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_181343_auto_off.png",
+    "old_params": {
+      "kp": 9.5,
+      "ki": 0.46,
+      "kd": 1.9,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_181343_auto_off.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-10 18:23:45",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_182345_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_182345_100s.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-10 18:49:01",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_184759_auto_off.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.8,
+      "ki": 0.45,
+      "kd": 1.7,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.8\nKi: 0.45\nKd: 1.7\nIntegralThreshold: 1.6\nReason: 当前响应无超调但接近设定值时上升较慢。小幅增加Kp和Ki以加快响应速度并消除余差，微调Kd以减小阻尼，稍微提高积分分离阈值让积分作用更早介入，从而缩短调节时间。",
+    "reason": "当前响应无超调但接近设定值时上升较慢。小幅增加Kp和Ki以加快响应速度并消除余差，微调Kd以减小阻尼，稍微提高积分分离阈值让积分作用更早介入，从而缩短调节时间。"
+  },
+  {
+    "time": "2026-07-10 18:49:44",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_184944_auto_off.png",
+    "old_params": {
+      "kp": 8.8,
+      "ki": 0.45,
+      "kd": 1.7,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_184944_auto_off.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-10 18:52:26",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_185209_100s.png",
+    "old_params": {
+      "kp": 8.8,
+      "ki": 0.45,
+      "kd": 1.7,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.3,
+      "ki": 0.58,
+      "kd": 1.9,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.3\nKi: 0.58\nKd: 1.9\nIntegralThreshold: 1.5\nReason: 增大积分系数 Ki 至 0.58 以加快消除 35s-60s 的平台期和余差；适当降低比例系数 Kp 并提高微分系数 Kd，增加系统阻尼，以抑制 80s 后的超调与缓慢下行波动。",
+    "reason": "增大积分系数 Ki 至 0.58 以加快消除 35s-60s 的平台期和余差；适当降低比例系数 Kp 并提高微分系数 Kd，增加系统阻尼，以抑制 80s 后的超调与缓慢下行波动。"
+  },
+  {
+    "time": "2026-07-10 18:55:05",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_185323_auto_off.png",
+    "old_params": {
+      "kp": 8.3,
+      "ki": 0.58,
+      "kd": 1.9,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.8,
+      "ki": 0.48,
+      "kd": 1.7,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.7,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.8\nKi: 0.48\nKd: 1.7\nIntegralThreshold: 1.7\nReason: 当前积分分离阈值过小且比例系数较低，导致积分未能及时介入，系统响应极慢。增大Kp至8.8并提高积分分离阈值至1.7，使积分尽早介入以加快前期响应，并微调Ki和Kd以确保稳定性和减小超调。",
+    "reason": "当前积分分离阈值过小且比例系数较低，导致积分未能及时介入，系统响应极慢。增大Kp至8.8并提高积分分离阈值至1.7，使积分尽早介入以加快前期响应，并微调Ki和Kd以确保稳定性和减小超调。"
+  },
+  {
+    "time": "2026-07-10 20:04:56",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_185323_auto_off.png",
+    "old_params": {
+      "kp": 8.3,
+      "ki": 0.58,
+      "kd": 1.9,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.7,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.5,
+      "ki": 0.5,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.9,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.5\nKi: 0.50\nKd: 1.8\nIntegralThreshold: 1.9\nReason: 当前系统起步响应过慢，将积分分离阈值提高至1.9以使积分作用提前介入，加快响应速度；同时适当降低Ki至0.50以避免积分过早介入引起超调，并微调Kp和Kd以维持系统稳定。",
+    "reason": "当前系统起步响应过慢，将积分分离阈值提高至1.9以使积分作用提前介入，加快响应速度；同时适当降低Ki至0.50以避免积分过早介入引起超调，并微调Kp和Kd以维持系统稳定。"
+  },
+  {
+    "time": "2026-07-10 20:08:26",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_200811_100s.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.5,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.9,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.7,
+      "ki": 0.43,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.7\nKi: 0.43\nKd: 1.8\nIntegralThreshold: 1.5\nReason: 减小积分系数 Ki 至 0.43 且降低积分分离阈值至 1.5 以抑制系统波动并减小超调；适当提高 Kp 至 8.7 以维持响应速度，Kd 保持 1.8 提供足够的微分阻尼。",
+    "reason": "减小积分系数 Ki 至 0.43 且降低积分分离阈值至 1.5 以抑制系统波动并减小超调；适当提高 Kp 至 8.7 以维持响应速度，Kd 保持 1.8 提供足够的微分阻尼。"
+  },
+  {
+    "time": "2026-07-10 20:11:05",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_200915_auto_off.png",
+    "old_params": {
+      "kp": 8.5,
+      "ki": 0.5,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.5,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.0,
+      "ki": 0.45,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.9,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.0\nKi: 0.45\nKd: 1.8\nIntegralThreshold: 1.9\nReason: 增大积分分离阈值至1.9以避免积分分离导致的起动失败（auto_off），同时降低比例系数 Kp 和积分系数 Ki 以减小超调。",
+    "reason": "增大积分分离阈值至1.9以避免积分分离导致的起动失败（auto_off），同时降低比例系数 Kp 和积分系数 Ki 以减小超调。"
+  },
+  {
+    "time": "2026-07-10 20:13:42",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_201327_100s.png",
+    "old_params": {
+      "kp": 8.0,
+      "ki": 0.45,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.9,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 8.7,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 8.7\nKi: 0.42\nKd: 1.8\nIntegralThreshold: 1.6\nReason: 减小积分分离阈值至1.6以避免过早引入积分造成累积偏差，增大Kp至8.7加快系统响应速度，微调减小Ki至0.42以抑制低频波动，保持较大的Kd提供足够阻尼从而减小超调。",
+    "reason": "减小积分分离阈值至1.6以避免过早引入积分造成累积偏差，增大Kp至8.7加快系统响应速度，微调减小Ki至0.42以抑制低频波动，保持较大的Kd提供足够阻尼从而减小超调。"
+  },
+  {
+    "time": "2026-07-10 20:15:55",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_201555_stopped.png",
+    "old_params": {
+      "kp": 8.7,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260710_201555_stopped.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-16 12:21:19",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_122023_100s.png",
+    "old_params": {
+      "kp": 8.7,
+      "ki": 0.42,
+      "kd": 1.8,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.6,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": {
+      "kp": 7.8,
+      "ki": 0.45,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.8,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "raw_text": "PID_TUNING_RESULT\nKp: 7.8\nKi: 0.45\nKd: 2.0\nIntegralThreshold: 1.8\nReason: 当前积分分离阈值较小导致积分作用启动延迟，出现响应平台。参考历史记录3，将阈值提高至1.8以加快消除静差；同时适当降低Kp并提高Kd，以增加系统阻尼，在保证快速响应的同时减小超调。",
+    "reason": "当前积分分离阈值较小导致积分作用启动延迟，出现响应平台。参考历史记录3，将阈值提高至1.8以加快消除静差；同时适当降低Kp并提高Kd，以增加系统阻尼，在保证快速响应的同时减小超调。"
+  },
+  {
+    "time": "2026-07-16 12:23:34",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_122334_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.45,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.8,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_122334_100s.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-16 12:26:56",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_122656_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.45,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 1.8,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_122656_100s.png",
+    "reason": ""
+  },
+  {
+    "time": "2026-07-16 12:30:16",
+    "image_path": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_123016_100s.png",
+    "old_params": {
+      "kp": 7.8,
+      "ki": 0.45,
+      "kd": 2.0,
+      "sample_time_s": 0.5,
+      "integral_separation_threshold": 5.0,
+      "output_min": 30.0,
+      "output_max": 100.0
+    },
+    "new_params": null,
+    "raw_text": "自动模式响应曲线已保存：E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\plc\\auto_response_20260716_123016_100s.png",
+    "reason": ""
+  }
+]

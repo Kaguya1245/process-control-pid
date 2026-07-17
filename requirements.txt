@@ -1,0 +1,9 @@
+PySide6>=6.6
+PyQt5>=5.15
+pyqtgraph>=0.13
+matplotlib>=3.7
+PyYAML>=6.0
+requests>=2.31
+python-snap7>=1.3
+fastapi>=0.111
+uvicorn>=0.30

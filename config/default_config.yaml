@@ -1,0 +1,70 @@
+project:
+  title: 基于单回路流量的积分分离 PID 实时控制系统
+  student_name: 王译辉
+  class_name: 自动化2306
+device:
+  mode: plc
+  plc_ip: 192.168.2.1
+  plc_port: 102
+  local_ip: 192.168.2.100
+  local_port: 3000
+  rack: 0
+  slot: 1
+  timeout_ms: 1000
+registers:
+  pv_vd_offset: 42
+  flow_vd_offset: 42
+  level_vd_offset: 50
+  output_vd_offset: 708
+  optional_pv_offsets:
+  - 42
+  - 46
+  - 50
+  inverter_start_q: Q0.0
+  use_inverter_start_pulse: false
+range:
+  flow_l_min:
+  - -0.075
+  - 33.0
+  level_cm:
+  - -0.6
+  - 45.3
+  electric_valve_flow_l_min:
+  - -0.075
+  - 33.0
+  inverter_flow_l_min:
+  - 0.0
+  - 75.0
+  output_percent:
+  - 0.0
+  - 100.0
+pid:
+  kp: 9.0
+  ki: 0.45
+  kd: 2.0
+  sample_time_s: 0.5
+  integral_separation_threshold: 5.0
+  output_min: 30.0
+  output_max: 100.0
+  manual_output: 40.0
+  setpoint: 6.0
+  input_filter_enabled: false
+  input_filter_alpha: 0.35
+alarm:
+  pv_low: 0.0
+  pv_high: 33.33
+logging:
+  enabled: true
+  directory: logs
+filtering:
+  enabled: true
+  median_window: 5
+  ema_alpha: 0.35
+  flow_spike_threshold_l_min: 0.8
+  level_spike_threshold_cm: 1.2
+llm:
+  agent_max_iterations: 5
+  agent_initial_output_percent: 40.0
+  agent_step_setpoint_l_min: 6.0
+  agent_stable_max_pv_l_min: 10.0
+  agent_stable_delta_l_min: 0.01

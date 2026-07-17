@@ -1,0 +1,102 @@
+[
+  {
+    "time": "2026-07-14 23:35:22",
+    "image": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\simulator\\auto_response_20260714_233522_100s.png",
+    "reason": "100s",
+    "step": {
+      "initial_output_percent": 40.0,
+      "setpoint_l_min": 6.0
+    },
+    "pid": {
+      "kp": 8.7,
+      "ki": 0.42,
+      "kd": 1.8,
+      "integral_separation_threshold": 1.6
+    },
+    "performance": {
+      "overshoot_l_min": 0.0,
+      "overshoot_percent": 0.0,
+      "settling_time_s": null
+    }
+  },
+  {
+    "time": "2026-07-14 23:37:29",
+    "image": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\simulator\\auto_response_20260714_233729_100s.png",
+    "reason": "100s",
+    "step": {
+      "initial_output_percent": 40.0,
+      "setpoint_l_min": 6.0
+    },
+    "pid": {
+      "kp": 10.0,
+      "ki": 0.42,
+      "kd": 1.8,
+      "integral_separation_threshold": 5.0
+    },
+    "performance": {
+      "overshoot_l_min": 0.0,
+      "overshoot_percent": 0.0,
+      "settling_time_s": null
+    }
+  },
+  {
+    "time": "2026-07-14 23:39:38",
+    "image": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\simulator\\auto_response_20260714_233938_100s.png",
+    "reason": "100s",
+    "step": {
+      "initial_output_percent": 40.0,
+      "setpoint_l_min": 6.0
+    },
+    "pid": {
+      "kp": 18.0,
+      "ki": 0.6,
+      "kd": 1.8,
+      "integral_separation_threshold": 5.0
+    },
+    "performance": {
+      "overshoot_l_min": 0.0,
+      "overshoot_percent": 0.0,
+      "settling_time_s": null
+    }
+  },
+  {
+    "time": "2026-07-14 23:41:52",
+    "image": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\simulator\\auto_response_20260714_234151_100s.png",
+    "reason": "100s",
+    "step": {
+      "initial_output_percent": 40.0,
+      "setpoint_l_min": 6.0
+    },
+    "pid": {
+      "kp": 100.0,
+      "ki": 5.0,
+      "kd": 2.0,
+      "integral_separation_threshold": 10.0
+    },
+    "performance": {
+      "overshoot_l_min": 0.0,
+      "overshoot_percent": 0.0,
+      "settling_time_s": null
+    }
+  },
+  {
+    "time": "2026-07-14 23:44:11",
+    "image": "E:\\Pycode\\过控课设\\process_control_pid\\llm_workspace\\simulator\\auto_response_20260714_234410_100s.png",
+    "reason": "100s",
+    "step": {
+      "initial_output_percent": 40.0,
+      "setpoint_l_min": 6.0
+    },
+    "pid": {
+      "kp": -10.0,
+      "ki": -0.5,
+      "kd": -0.2,
+      "integral_separation_threshold": 5.0
+    },
+    "performance": {
+      "overshoot_l_min": 0.0,
+      "overshoot_percent": 0.0,
+      "settling_time_s": null
+    }
+  }
+]

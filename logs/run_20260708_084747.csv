@@ -1,0 +1,8 @@
+﻿time,sp,flow_pv,flow_ma,level,level_ma,out,mode,connected,message
+2026-07-08T08:47:52.705,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:47:57.761,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:48:03.236,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:48:08.281,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:48:13.781,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:48:18.814,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
+2026-07-08T08:48:24.320,6.0000,0.0000,4.0000,0.0000,4.0000,40.0000,manual,0,通信/控制错误：TCP connection failed: timed out
