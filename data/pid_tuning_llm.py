@@ -15,7 +15,7 @@ from data.response_memory import format_response_memory
 
 
 TUZI_BASE_URL = os.getenv("TUZI_BASE_URL", "https://api.tu-zi.com/v1")
-TUZI_API_KEY = os.getenv("TUZI_API_KEY", "sk-h9Oq0H0Wmxg27Zg5dfB2C7XdxIfMPSo40RpVc4TRYxJBawmX")
+TUZI_API_KEY = os.getenv("TUZI_API_KEY", "sk-xxxxx")
 MODEL = os.getenv("TUZI_VISION_MODEL", "gemini-3-flash-preview")
 TIMEOUT_SECONDS = 90
 MAX_TOKENS = 800

@@ -31,7 +31,7 @@ class TestLLM(unittest.TestCase):
             ]
         })
         headers = {
-            'Authorization': 'Bearer sk-xqNjMY82mr4zohhVxSJJ0UbhJvjhClck4Fe5yjJEmWoIYgb6',
+            'Authorization': 'Bearer sk-xxxxx',
             'Content-Type': 'application/json'
         }
 
